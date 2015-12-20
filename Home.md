@@ -11,5 +11,5 @@ Current development is in progress for version 1.0
    * #Tags input by the user.
 
 1.  Reports
-   a. Generating Monthly Reports.
-   b. User input cost per unit and calculates the monthly expense.
+   * Generating Monthly Reports.
+   * User input cost per unit and calculates the monthly expense.
