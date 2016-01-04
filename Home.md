@@ -10,6 +10,13 @@ Current development is in progress for version 1.0
    * Saving the diary marked.
    * #Tags input by the user.
 
-1.  Reports
+2.  Reports
    * Generating Monthly Reports.
    * User input cost per unit and calculates the monthly expense.
+
+### Technical Features
+* Tab Navigation
+* Scrollable Tabs
+* 3-Way Image Buttons
+* Grid Views
+* Sliding Menu
