@@ -13,6 +13,7 @@ Current development is in progress for version 1.0
 2.  Reports
    * Generating Monthly Reports.
    * User input cost per unit and calculates the monthly expense.
+   * Visually Compare usage/consumption (via histogram or pie chart).
 
 ### Technical Features
 * Tab Navigation
@@ -20,3 +21,4 @@ Current development is in progress for version 1.0
 * 3-Way Image Buttons
 * Grid Views
 * Sliding Menu
+* Histogram or Pie Chart for visual comparison
