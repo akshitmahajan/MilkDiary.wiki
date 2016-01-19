@@ -17,8 +17,17 @@ Current development is in progress for version 1.0
 
 ### Technical Features
 * Tab Navigation
-* Scrollable Tabs
 * 3-Way Image Buttons
 * Grid Views
+
+Upcoming:
+* Scrollable Tabs
 * Sliding Menu
 * Histogram or Pie Chart for visual comparison
+
+### Issues in v-1.0
+1. 3way buttons not working properly, while navigating between dates in calendar.
+2. Backbutton pressed feature not implemented.
+3. UI for small screen phones not getting rendered properly. (Save button not visible)
+4. Fragment On Resume not working.
+5. Images need to be modified properly depicting HIT & MISS.
