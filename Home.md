@@ -1,6 +1,8 @@
 # Welcome to the MilkDiary wiki!
 
-Current development is in progress for version 1.0
+Version 1.0 is released on google PlayStore 
+
+Bug fixing is in progress for version 1.0
 
 ## Features mapped in MilkDiary v1.0:
 
