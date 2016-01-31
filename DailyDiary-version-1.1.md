@@ -12,7 +12,8 @@
 The users can configure the tags based on their daily activity and usage.
 
 ## Notifications
-* Users can configure the settings to receive periodic(Daily, Weekly, Monthly) notifications.
+* Users can configure the settings to receive periodic(Daily (Daily, Weekly, Monthly) notifications.
+* Users can also configure to set this for multiple times a day like morning, evening etc. (ex. maid service can be configured in morning and evening).
 
 ## Capturing User Response directly via the notification. (Without launching the app) - Need to check the feasibility.
 * Swipe Based Input for capturing Hit/Miss
