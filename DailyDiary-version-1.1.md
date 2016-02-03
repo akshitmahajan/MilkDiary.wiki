@@ -7,9 +7,10 @@
 * MilkVendor 
 * Gym/Fitness 
 * Cylinder/Utilities 
-* Bill Payment and more..
+* Bill Payment 
+* Groceries and more..
 
-The users can configure the tags based on their daily activity and usage.
+The users can configure the tags based on their daily activity and usage. It can also give an option for the maid/cook or employee to notify the user for leave in advance. 
 
 ## Notifications
 * Users can configure the settings to receive periodic(Daily (Daily, Weekly, Monthly) notifications.
